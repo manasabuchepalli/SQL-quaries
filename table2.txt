@@ -1,0 +1,121 @@
+package svpcet;
+
+public class Employee {
+	String college;
+	int age=21;
+	
+	Employee(String college){
+		this.college=college;
+	}
+	void display() {
+		System.out.println(college);
+		System.out.println(age);
+	}
+	public static void main(String[] args) {
+		Employee e=new Employee("Padma");
+		e.display();
+		Employee e1=new Employee("Ankitha");
+		e1.display();
+		Employee e2=new Employee("Manasa");
+		e2.display();
+	}
+
+}
+
+DAY 28
+
+CREATE DATABASE collegeDB;
+Use CollegeDB;
+CREATE TABLE Student(
+Student_id Int,
+Name Varchar(10),
+Age Int,
+Marks DECIMAL(5,2)
+);
+INSERT INTO Student(Student_id,Name,Age,Marks)VALUES
+(101, 'Manasa',21,90),
+(102,'Dhanu',20,91),
+(103,'Ankitha',21,90),
+(104,'Paddu',24,91);
+select * from Student;
+select name,student_id ,Marks,Age from Student;
+
+-- CREATE DATABASE collegeDB;
+-- Use CollegeDB;
+-- CREATE TABLE Student(
+-- Student_id Int,
+-- Name Varchar(10),
+-- Age Int,
+-- Marks DECIMAL(5,2)
+-- );
+-- INSERT INTO Student(Student_id,Name,Age,Marks)VALUES
+-- (101, 'Manasa',21,90),
+-- (102,'Dhanu',20,91),
+-- (103,'Ankitha',21,90),
+-- (104,'Paddu',24,91);
+-- select * from Student;
+-- select name,student_id ,Marks,Age from Student;
+-- UPDATE Student
+-- set marks=99
+-- where Student_id=104;
+-- select*from Student;
+-- set sql_safe_updates=1;
+-- select * from Student;
+-- ALTER TABLE Student
+-- ADD email VARCHAR(100);
+-- Select * from Student;
+-- Select * from Student;
+-- ALTER TABLE Student
+-- ADD email VARCHAR(100);
+-- Select * from Student;
+-- ALTER TABLE Student
+-- MODIFY name VARCHAR(50);
+-- desc Student;
+-- ALTER TABLE Student
+-- RENAME COLUMN 
+name To Student_name;
+-- desc Student;
+-- CREATE DATABASE serviceDB;
+-- Use serviceDB;
+-- CREATE TABLE Person (
+-- person_id INT PRIMARY KEY,
+-- name VARCHAR(50)
+-- );
+-- CREATE TABLE Passport(
+-- passport_id INT PRIMARY KEY,
+-- passport_number VARCHAR(20),
+-- person_id INT UNIQUE,
+-- FOREIGN KEY (person_id)
+-- REFERENCES Person(person_id)
+-- );
+-- INSERT INTO Person
+-- VALUES
+-- (1,'Rahul'),
+-- (2,'Priya');
+-- INSERT INTO Passport
+-- VALUES
+-- (101,'IND12345', 1),
+-- (102,'IND67890', 2);
+-- select * from passport;
+--------------------------
+- CREATE TABLE Person (
+-- person_id INT PRIMARY KEY,
+-- name VARCHAR(50)
+-- );
+-- CREATE TABLE Passport(
+-- passport_id INT PRIMARY KEY,
+-- passport_number VARCHAR(20),
+-- person_id INT UNIQUE,
+-- FOREIGN KEY (person_id)
+-- REFERENCES Person(person_id)
+-- );
+-- INSERT INTO Person
+-- VALUES
+-- (1,'Rahul'),
+-- (2,'Priya');
+-- INSERT INTO Passport
+-- VALUES
+-- (101,'IND12345', 1),
+-- (102,'IND67890', 2);
+-- select * from passport;
+
